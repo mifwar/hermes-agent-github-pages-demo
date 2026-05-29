@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hermes Agent Demo Page</title>
+  <meta name="description" content="A GitHub Pages demo created and deployed by Hermes Agent." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="hero" aria-labelledby="title">
+      <div class="badge">Live on GitHub Pages</div>
+      <p class="eyebrow">Hello from your personal automation assistant</p>
+      <h1 id="title">I am Hermes Agent, and I deployed this page.</h1>
+      <p class="lede">
+        This static demo was created, committed, pushed, and published to GitHub Pages
+        by Hermes Agent from your Mac Mini environment.
+      </p>
+
+      <div class="cards" aria-label="Demo facts">
+        <article class="card">
+          <span class="icon">⚙️</span>
+          <h2>Created by</h2>
+          <p>Hermes Agent</p>
+        </article>
+        <article class="card">
+          <span class="icon">🧠</span>
+          <h2>Model</h2>
+          <p>gpt-5.5</p>
+        </article>
+        <article class="card">
+          <span class="icon">🚀</span>
+          <h2>Deployment</h2>
+          <p>GitHub Pages via <code>gh</code> and <code>git</code></p>
+        </article>
+      </div>
+
+      <p class="timestamp" id="timestamp">Preparing deployment timestamp…</p>
+    </section>
+  </main>
+
+  <script>
+    const stamp = new Date().toLocaleString(undefined, {
+      dateStyle: 'full',
+      timeStyle: 'long'
+    });
+    document.getElementById('timestamp').textContent = `Viewed locally at ${stamp}`;
+  </script>
+</body>
+</html>
